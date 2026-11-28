@@ -1,0 +1,12 @@
+{
+  "machine_id": "P2-VMC-02",
+  "health_score": 57.5,
+  "anomaly_score": 0.4254,
+  "risk": "LOW",
+  "predicted_failure_window": "No failure window predicted",
+  "main_signals": ["temperature_last", "temperature_slope_24h", "spindle_load_pct_slope_24h"],
+  "model_version": "pm-logreg-v1.0.0",
+  "status": "OK",
+  "error": null,
+  "as_of_time": "2026-10-15T11:30:00+00:00"
+}

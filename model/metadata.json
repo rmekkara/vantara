@@ -1,0 +1,9 @@
+{
+  "model_version": "pm-logreg-v1.0.0",
+  "algorithm": "class-weighted logistic regression",
+  "feature_window_hours": 24,
+  "prediction_horizon_hours": "24-72",
+  "rows": 197735,
+  "positive_rows": 1119,
+  "pilot_failures": 23
+}

@@ -1,0 +1,16 @@
+{
+  "model_version": "pm-logreg-v1.0.0",
+  "evaluation_design": "chronological 70/30 hourly holdout; threshold selected on training only; event results reported for every pilot failure",
+  "pilot_classes": ["IMM", "VMC"],
+  "threshold": 0.85,
+  "test_window_start": "2026-07-23 12:30:00+00:00",
+  "hourly_recall": 0.123,
+  "hourly_precision": 0.0694,
+  "hourly_false_positive_rate": 0.0068,
+  "test_failures": 5,
+  "test_failures_detected_ge_24h": 1,
+  "test_failure_early_detection_rate": 0.2,
+  "all_pilot_failures_backtested": 23,
+  "target_met": false,
+  "confusion_matrix": {"tn": 58692, "fp": 402, "fn": 214, "tp": 30}
+}
